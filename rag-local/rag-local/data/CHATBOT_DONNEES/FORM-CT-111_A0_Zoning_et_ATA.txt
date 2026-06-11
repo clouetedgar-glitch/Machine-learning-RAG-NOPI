@@ -1,0 +1,491 @@
+================================================================================
+ZONING ET ATA
+FORM-CT-111_A0
+Durée du module : 3h
+Maser Engineering - www.maser-engineering.com
+================================================================================
+
+
+SOMMAIRE
+--------
+1. Objectif de la séance
+2. But de l'ATA
+3. Découpage des systèmes par numérotation ATA
+4. Découpage de la structure par numérotation ATA
+
+
+================================================================================
+1. OBJECTIF DE LA SÉANCE
+================================================================================
+
+  - Nommer et classer l'ensemble des systèmes d'un aéronef de tonnage > 5,7 T selon ATA100
+  - Nommer et classer les différentes sections de la structure d'un aéronef de tonnage > 5,7 T
+    selon ATA100
+  - Connaitre la structure générale d'un aéronef
+  - Connaitre les clés pour se situer autour et dans un aéronef
+
+
+================================================================================
+2. BUT DE L'ATA
+================================================================================
+
+A4A Airlines for AMERICA (anciennement : ATA - Air Transport Association of America)
+
+L'association Air Transport Association of America a été fondée en 1936 par un groupe de
+14 compagnies aériennes des États-Unis.
+
+Le nom ATA a évolué en décembre 2011 vers A4A. Ce changement a été effectué lors d'un
+Forum sur les essais non destructifs (NDT pour Non Destructive Testing).
+
+A ce jour, tous les constructeurs doivent standardiser leurs différents documents pour tout
+nouvel aéronef construit.
+
+Le document de référence de l'association internationale s'appelle : ATA Spécification 100
+
+  ATTENTION : Tous les constructeurs mondiaux ne sont pas adhérents de l'association :
+  ils ne sont pas obligés d'appliquer cette normalisation.
+
+---
+
+ATA (Air Transport Association of America)
+
+Le découpage en ATA permet de référencer chaque pièce de l'aéronef en fonction du système
+auquel elle appartient. Les ATA sont repris dans l'ensemble des documents et plans de la
+construction des aéronefs ainsi que dans les documents spécifiques servant à la maintenance.
+
+En maintenance, les ATA principaux et notamment ceux de la structure doivent être mémorisés
+par les techniciens.
+
+Nous aborderons plus loin l'ensemble des documents spécifiques à la maintenance.
+
+
+================================================================================
+3. DÉCOUPAGE DES SYSTÈMES PAR NUMÉROTATION ATA
+================================================================================
+
+[SCHÉMA - PAGE 9 : Vue éclatée d'un aéronef avec localisation des ATA]
+  Représentation d'un avion en vue éclatée (type Airbus/Boeing) avec identification des
+  principaux chapitres ATA positionnés sur l'aéronef :
+    - 21 Air conditionné  : dans la partie centrale du fuselage (sous-plancher)
+    - 23 Communication    : dans la partie centrale supérieure du fuselage
+    - 32 (x2)             : trains d'atterrissage (avant et principal)
+    - 34 Radar            : dans le nez de l'avion (radôme)
+    - 35 Oxygène          : à l'avant gauche du fuselage
+    - 36 Air              : à l'arrière droit (côté moteur)
+    - 54                  : nacelle/mât moteur
+    - 55                  : empennage horizontal/vertical
+    - 57                  : voilure
+    - 72 GTR              : moteur (turbine à gaz)
+    - 72 (sous fuselage)  : groupe moteur
+    - 79 APU              : groupe auxiliaire de puissance (à l'arrière du fuselage)
+  En encart : vue en coupe Section A-A montrant la disposition des sièges passagers
+  et détail d'une coupe du circuit pneumatique (ATA 36) avec les composants :
+  upper duct, coupling, starter control valve, seal, lower duct, electrical connector,
+  pneumatic starter, seal.
+[FIN SCHÉMA]
+
+---
+
+ATTENTION :
+
+Selon les types d'aéronefs, certains ATA ne seront pas forcément utilisés car le système
+n'est pas monté (existant).
+Exemple : Les hélices => ATA 60 ne sont pas montées sur les Airbus A320 ; A330 ; A350 & A380
+
+Certains ATA ne sont pas utilisés pour permettre leur utilisation ultérieurement lors des
+évolutions techniques des avions.
+Exemple : ATA47 inerting ; évolution technique de la mise à l'air des réservoirs carburant
+par appauvrissement en taux d'oxygène depuis l'accident du TWA 800 (juillet 1996)
+
+---
+
+TABLEAU GÉNÉRAL DES CHAPITRES ATA
+
+  N° chapitres    ATA concernés
+  ─────────────   ──────────────────────────────────────────────────────────────
+  00 ► 20         ATA générally
+                  Procédures d'utilisation manuels, procédures des généralités
+                  avion (servicing, tractage, etc.)
+
+  21 ► 49         Aircraft System
+                  Tous les systèmes (hydraulique, carburant, incendie, etc.)
+                  de l'appareil sauf la motorisation
+
+  50 ► 57         Structure
+                  Fuselage, voilure, empennage, etc.
+
+  61 ► 67         Propeller / Rotor
+                  Hélices et rotor, y compris le dégivrage de ceux-ci
+
+  71 ► 84         Power plant
+                  Motorisation / Groupe moteur
+
+---
+
+00 ► 20 — Aircraft System – Généralités
+  (Illustration de référence : Manuel de Maintenance Airbus A330 - AMM)
+
+  00 - Introduction
+  05 - Time limit / Maintenance check       (Action de maintenance, visite avion)
+  06 - Dimensions / Aeras                   (Dimension avion / zoning)
+  07 - Lifting & shoring                    (Mise sur vérins)
+  08 - Leveling & Weighting                 (Mise à niveau et pesée)
+  09 - Towing & Taxiing                     (Tractage avion)
+  10 - Parking, mooring, Storage & Return to service
+                                            (Protection pour mise en garage, amarrage)
+  11 - Placards & Marking                   (Étiquettes & marquages)
+  12 - Servicing                            (Procédures de maintenance courantes)
+  20 - Standard practices                   (Normes de mise en pratique des actions standard)
+
+---
+
+21 ► 49 — Aircraft System – Systèmes avion
+  (Illustrations de référence : schéma électrique panneau 35VU A330 ;
+   dessin éclaté du train d'atterrissage principal avec légende des composants :
+   Retraction Actuating Cylinder, FWD Pintle Pin, Attachment Lugs, Cross Tube,
+   Drag Stay, Shock Absorber Filling and Inflation Valve, Main Fitting, Lock Stay,
+   Side Stay, Slave Link Supporting Elec. and Hyd. Services, Torque Link,
+   Shock Absorber Damper, Jacking Dome, Brake Torque Flanges, Debogging Lug,
+   Downlock Springs, Lock Stay Actuator)
+
+  21 - Air conditioning                     (Climatisation)
+  22 - Auto flight                          (Pilotage automatique)
+  23 - Communications                       (Communications)
+  24 - Electrical power                     (Courant électrique – Génération alternative)
+  25 - Equipement / Furnishings             (Équipement / Ameublement)
+  26 - Fire protection                      (Protection contre les incendies)
+  27 - Flight controls                      (Commandes avion)
+  28 - Fuel                                 (Carburant)
+  29 - Hydraulic power                      (Energie hydraulique)
+  30 - Ice and rain protection              (Protection contre la pluie et le gel)
+  31 - Indicating / Recording systems       (Systèmes de signalisation / Enregistrement)
+  32 - Landing gear                         (Train d'atterrissage)
+  33 - Lights                               (Éclairage)
+  34 - Navigation                           (Navigation)
+  35 - Oxygen                               (Oxygène)
+  36 - Pneumatic                            (Pneumatique)
+  37 - Vacuum                               (Pompe à air)
+  38 - Water / Waste                        (Eau / Évacuation)
+  41 - Water ballast                        (Ballaste eau)
+  44 - Cabin systems                        (Systèmes cabine)
+  45 - Central maintenance system (CMS)     (Système central de maintenance)
+  46 - Information system                   (Systèmes d'information)
+  47 - Inert gas system                     (Système gaz inertes)
+  49 - Airborne auxiliary power             (Sources auxiliaires d'énergie à bord)
+
+---
+
+50 ► 57 — Structure (Fuselage, voilure, empennage, …)
+  (Illustrations de référence : vues structurales A330 — vue éclatée de l'avion avec
+   sections numérotées, coupe fuselage avec Door Frame/FR12, Stringer, FR24,
+   détail structure cadre avec Forward Attach-Fitting, Outer Frame Lower Section,
+   Rear Attach-Fitting, FR41, FR42, Rear Attach-Fitting, Beam, Stiffener,
+   Forward Attach-Fitting, Rear Spar, Rod, Inner Frame Lower Section, Door,
+   Outer Splice, Vertical Stiffeners, Upper Skin Panel, Forward Spar,
+   Lower Skin Panel, Upper Skin Cruciform-Fitting, Vertical T-Fitting,
+   Lower Skin T-Fitting, RIB1)
+
+[SCHÉMA - PAGE 18 : Localisation ATA Structure sur aéronef]
+  Vue 3/4 avant d'un avion (type A320/A330) avec flèches d'identification des zones :
+    - 52 : Portes (flèches pointant sur la porte avant gauche et la porte de soute)
+    - 53 : Fuselage (flèche sur le corps central du fuselage)
+    - 54 : Nacelles/Pylons (flèche sur le mât moteur sous l'aile)
+    - 55 : Stabilisateurs / Empennage (flèche sur l'empennage horizontal)
+    - 56 : Hublots (flèche sur les fenêtres du cockpit)
+    - 57 : Voilure (flèche sur l'aile droite vue de dessous)
+[FIN SCHÉMA]
+
+  50 - Cargo and accessory compartments     (Cargo et accessoires des compartiments)
+  52 - Doors                                (Portes)
+  53 - Fuselage                             (Fuselage)
+  54 - Nacelles / Pylons                    (Nacelles / Mats)
+  55 - Stabilizers                          (Empennage)
+  56 - Windows                              (Hublots)
+  57 - Wings                                (Voilure)
+
+---
+
+61 ► 67 — Propeller / Rotor
+  (Illustration de référence : dessin d'hélice sur turbopropulseur avec numérotation
+   des composants 100, 134, 117, 122, 126, 137, 104...)
+
+  Hélices et rotor, y compris le dégivrage de ceux-ci.
+
+  61 - Propeller / Propulsion               (Mécanismes d'hélices)
+  62 - Rotor                                (Rotor)
+  63 - Rotor Drive(s)                       (Transmission au rotor)
+  64 - Tail Rotor                           (Rotor anti-couple)
+  65 - Tail Rotor drive                     (Transmission au rotor anti-couple)
+  66 - Folding Blades / Pylon               (Repliage pales / Mat)
+  67 - Rotor Flight Control                 (Commandes du rotor / Hélicoptère)
+
+---
+
+71 ► 84 — Power plant (Motorisation / Groupe moteur)
+  (Illustrations de référence : dessin éclaté d'un turboréacteur double flux — vue
+   3/4 avant montrant la soufflante et les premiers étages compresseur ;
+   vue en coupe partielle arrière montrant la turbine et les carters)
+
+  71 - Power Plant                          (Motorisation / Groupe moteur)
+  72 - Engine Turbine / Turbo Prop /
+       Ducted or Unducted Fan               (Moteur à turbine / Turbo propulseur /
+                                             Soufflante / Hélice carénée / non carénée)
+  73 - Engine Fuel and Control             (Carburant moteur et commandes)
+  74 - Ignition                             (Allumage)
+  75 - Air                                  (Air - Refroidissement, anti givrage, …)
+  76 - Engine Controls                      (Commandes moteur)
+  77 - Engine Indicating                    (Indicateurs moteur)
+  78 - Exhaust                              (Tuyère)
+  79 - Oil                                  (Huile)
+  80 - Starting                             (Démarrage)
+  81 - Turbine                              (Turbine)
+  82 - Water injection                      (Injection d'eau)
+  83 - Accessory / Gearbox                  (Accessoires / Boite de vitesses)
+  84 - Propulsion augmentation              (Post propulsion)
+
+
+================================================================================
+4. DÉCOUPAGE DE LA STRUCTURE PAR NUMÉROTATION ATA
+================================================================================
+
+[SCHÉMA - PAGE 25 : Éléments structuraux du fuselage]
+  Représentation 3D d'une section de fuselage (type cylindrique) montrant :
+    - Vue d'ensemble du tronçon cylindrique avec hublots (Circumferential direction)
+    - Vue partielle en détail de 2 panneaux avec légende :
+        * Frames     : cadres circumférentiels verticaux (raidisseurs transversaux)
+        * Panel skin : peau du panneau (revêtement extérieur)
+        * Stringers  : lisses longitudinales (raidisseurs dans l'axe de l'avion)
+    - Flèche "Longitudinal direction" indiquant l'axe avant/arrière
+[FIN SCHÉMA]
+
+La structure de fuselage est faite de panneaux renforcés par :
+  - des cadres raidisseurs circonférentiels appelés également "frames".
+  - des lisses raidisseurs longitudinaux appelés également "stringers".
+
+Ces éléments structuraux servent aussi de repérage de certains éléments système de l'avion.
+
+---
+
+La structure d'un avion est un assemblage de plusieurs sections (tronçons) qui ont été
+préassemblées dans divers lieux.
+Ces sections permettent de se situer dans un avion.
+
+(Illustration de référence : vue éclatée A330 montrant les tronçons codés par couleur selon
+les partenaires industriels : Aérospatiale, Messerschmitt-Bölkow-Blohm, British Aerospace,
+CASA, Belairbus, CFMI or IAE)
+
+---
+
+REPÈRE ORTHONORMÉ TRIDIMENSIONNEL
+
+Les côtes de chaque élément de la structure d'un avion ont pour origine un repère orthonormé
+tridimensionnel.
+Ce repère (X, Y, Z) prend son point de convergence à l'avant du premier cadre avion.
+
+[SCHÉMA - PAGE 27 : Repère X, Y, Z de l'avion]
+  Vue de profil de l'avion avec :
+    - Axe X : horizontal, positif vers l'arrière (origine = point 0 à l'avant)
+    - Axe Z : vertical, positif vers le haut
+    - Axe Y : latéral, positif vers la gauche (côté gauche)
+    - Point 0 : convergence des axes à l'avant du fuselage (avant FR0/FR1)
+    - Coupe A-A indiquée par deux traits verticaux au niveau du fuselage central
+
+  Vue en Coupe AA (regardant vers le nez de l'avion) :
+    - Centre du cercle = axe X
+    - Z positif vers le haut, Z négatif vers le bas
+    - Y positif vers la gauche, -Y vers la droite
+    - "Axe plancher cabine" indiqué en diagonale (repère plancher)
+[FIN SCHÉMA]
+
+---
+
+[SCHÉMA - PAGE 28 : Numérotation des Lisses (Stringer) et des Cadres (Frame)]
+
+  GAUCHE - Numérotation des lisses (Stringer) :
+    Diagramme circulaire représentant la coupe transversale du fuselage.
+    Les stringers sont numérotés de 1 à 43 environ, répartis sur tout le pourtour :
+      - Haut (axe Z+) : Stringer 1 et 2 au sommet (côtés gauche/droit)
+      - Flanc gauche : Stringer 3 à 19 (de haut vers le bas)
+      - Flanc droit : Stringer 3 à 19 symétriquement
+      - Bas (axe Z-) : Stringer 20 au fond, puis 21 à 43 sur les flancs inférieurs
+    Axes X et Z indiqués au centre du diagramme avec l'origine 0.
+
+  DROITE - Numérotation des cadres (Frame) :
+    Dessin de profil du fuselage (vue latérale) indiquant les Sections et les cadres (FR) :
+      Sections visibles : 11/12, 13/14, 15
+      Correspondances STA (Station = cote X en pouces) / FR (Frame number) :
+        STA334/FR0,  STA350/FR1,  STA385/FR2,  STA409/FR3,  STA433/FR4,
+        STA455/FR5,  STA476/FR6,  STA497/FR7,  STA519/FR8,  STA539/FR9,
+        STA559/FR10, STA579/FR11, STA605/FR12, STA631/FR13, STA657/FR14,
+        STA683/FR15, STA709/FR16, STA732/FR17, STA732/FR17A, STA760/FR18,
+        STA783/FR19A, STA808/FR20,
+        STA843/FR21, STA897/FR23, STA950/FR24, STA977/FR24A, STA1003/FR25,
+        STA1057/FR26, STA1110/FR27, STA1163/FR28, STA1217/FR29, STA1270/FR30,
+        STA1323/FR31, STA1377/FR32, STA1430/FR33, STA1483/FR34, STA1537/FR35,
+        STA1590/FR36, STA1641/FR37, STA1869/FR38, STA1725/FR39, STA1753/FR40,
+        STA1810/FR41, STA1923/FR42, STA1976/FR43, STA2029/FR44, STA2083/FR45,
+        STA2136/FR47
+[FIN SCHÉMA]
+
+---
+
+NUMÉROTATION DES ZONES (Zoning)
+
+En complément des informations apportées par les repères orthonormés X, Y, Z,
+pour permettre de se localiser, on utilise :
+  - les zones principales
+  - les zones secondaires
+  - les zones spécifiques
+
+La numérotation des zones se fait sur 3 digits :
+
+    [1] [2] [2]
+     |   |   |
+     |   |   +--- 3ème digit : zones spécifiques
+     |   +------- 2ème digit : zones secondaires
+     +----------- 1er digit  : zones principales
+
+---
+
+[SCHÉMA - PAGE 29 : Zones sur profil de fuselage (vue latérale)]
+  Vue de profil de l'avion complet avec toutes les zones numérotées :
+
+  PARTIE SUPÉRIEURE (au-dessus du plancher, zone 200) :
+    110, 210, 211, 212, 221, 222, 223, 224, 231, 232, 233, 234, 241, 242, 243, 244,
+    141, 142, 145, 146, 147, 148, 149, 151, 152, 153, 154, 161, 162, 163, 164,
+    171, 172, 251, 252, 253, 254, 261, 262, 263, 264, 271, 272, 273, 274,
+    311, 312, 313, 314, 315, 316, 317, 321, 322, 323, 324, 325, 326
+
+  PARTIE INFÉRIEURE (sous plancher, zone 100) :
+    121, 122, 123, 131, 132, 133, 134, 137, 138, 143, 144,
+    191, 192, 195, 196, 197, 198
+
+  Flèche A (au sol) indiquant la direction "avant" de l'avion.
+[FIN SCHÉMA]
+
+---
+
+LES ZONES PRINCIPALES (1er digit) :
+Elles permettent de définir où l'on se trouve dans l'avion.
+Ces zones peuvent couvrir plusieurs sections avion.
+
+[SCHÉMA - PAGE 30 : Zones principales sur l'avion]
+  Vue de profil et vue de face de l'avion avec indication des zones principales :
+
+  Vue de profil (latérale) :
+    - Zone 100 : sous-plancher du fuselage (partie inférieure)
+    - Zone 200 : dessus plancher du fuselage (partie supérieure cabine)
+    - Zone 300 : empennage (queue de l'avion)
+    - Zone 800 : portes (indiqué en plusieurs points le long du fuselage)
+
+  Vue de face (frontale) :
+    - Zone 500 : voilure gauche (vue pilote : aile gauche)
+    - Zone 600 : voilure droite (vue pilote : aile droite)
+    - Zone 400 : moteurs et pylons (4 positions indiquées sous les ailes et au fuselage)
+    - Zone 700 : trains d'atterrissage (3 positions au sol : train avant + 2 trains principaux)
+[FIN SCHÉMA]
+
+  +-------+-----------------------------------------------+
+  | Zones |              Désignation                      |
+  | avion |                                               |
+  +-------+-----------------------------------------------+
+  |  100  | Zone inférieure de fuselage jusqu'à la        |
+  |       | cloison arrière pressurisée                   |
+  +-------+-----------------------------------------------+
+  |  200  | Zone Supérieure du fuselage jusqu'à la        |
+  |       | cloison arrière pressurisée                   |
+  +-------+-----------------------------------------------+
+  |  300  | Empennage avion                               |
+  +-------+-----------------------------------------------+
+  |  400  | Zones d'implantation moteurs et Pylons        |
+  +-------+-----------------------------------------------+
+  |  500  | Zone voilure gauche                           |
+  +-------+-----------------------------------------------+
+  |  600  | Zone voilure droite                           |
+  +-------+-----------------------------------------------+
+  |  700  | Zone des trains d'atterrissage                |
+  +-------+-----------------------------------------------+
+  |  800  | Zone des portes avion                         |
+  +-------+-----------------------------------------------+
+
+---
+
+LES ZONES SECONDAIRES (2ème digit) :
+Ce sont des sous-zones des zones principales.
+Les zones 100 et 200 sont divisées en sous-zones en fonction du n° de section :
+  - En sous-plancher, les numéros sont identiques à ceux de la section.
+    Exemple : tronçon 11 → zone 110
+  - Au-dessus du plancher, la règle est la même.
+    Exemple : tronçon 14 → zone 240
+
+[SCHÉMA - PAGE 31 : Sections de l'avion et zones secondaires (vue de profil)]
+  Vue de profil du fuselage complet avec indication des sections (tronçons) :
+    Sections (de l'avant vers l'arrière) : 11/12 | 13/14 | 15 | 16/17 | 18 | 19 | 19-1
+  Repères de cadres aux jonctions de sections :
+    STA350/FR1, STA950/FR24, STA1537/FR35, STA2138/FR47, STA3043/FR64,
+    STA3366/FR70, STA3655/FR77, STA3668/FR78, STA4011/FR87
+  Repère intermédiaire : STA334/FR0 (début fuselage), STA3662 (zone arrière)
+  Le plancher cabine est visible horizontalement.
+  Les hublots passagers sont dessinés tout au long du fuselage (sections 13/14 à 19).
+[FIN SCHÉMA]
+
+[SCHÉMA - PAGE 32 : Zones secondaires sur profil de fuselage]
+  Vue de profil de l'avion complet avec numéros de zones secondaires indiqués :
+
+  PARTIE SUPÉRIEURE (zone 200) :
+    De gauche à droite : 210, 220, 830/840, 230, 830/840, 240, 830/840, 250,
+                         830/840, 260, 840/830, 270, 320
+
+  PARTIE INFÉRIEURE (zone 100) :
+    De gauche à droite : 110, 120, 820, 130, 140, 150, 820, 160, 170, 310
+
+  Note : les zones 820, 830 et 840 correspondent aux portes (zone 800 spécifique
+         à chaque section) qui apparaissent à plusieurs endroits le long du fuselage.
+[FIN SCHÉMA]
+
+---
+
+LES ZONES SPÉCIFIQUES (3ème digit) :
+
+Les chiffres pairs sont réservés pour la partie droite et les chiffres impairs pour la
+partie gauche (en se situant dans l'avion et en regardant vers l'avant).
+
+Les numérotations sont symétriques au-dessus et au-dessous du plancher cabine.
+
+[SCHÉMA - PAGE 33 : Vue en coupe transversale du fuselage - Zones spécifiques]
+  Représentation d'un cercle (coupe du fuselage vue de face, regardant vers le nez) :
+  Le cercle est divisé en 4 quadrants par 2 axes (horizontal = plancher cabine,
+  vertical = axe de symétrie gauche/droite) et subdivisé en 8 zones :
+
+  Partie SUPÉRIEURE du fuselage (au-dessus du plancher) :
+    +-------+-------+
+    |   3   |   4   |   (haut - plafond cabine)
+    +-------+-------+
+    |   1   |   2   |   (milieu haut - parois latérales hautes)
+    +-------+-------+
+                        PLANCHER CABINE
+  Partie INFÉRIEURE du fuselage (sous-plancher) :
+    +-------+-------+
+    |   1   |   2   |   (milieu bas - parois latérales basses)
+    +-------+-------+
+    |   3   |   4   |   (bas - carénage ventral)
+    +-------+-------+
+
+  Règle : gauche de l'avion (côté pilote G) = chiffres IMPAIRS (1, 3)
+          droite de l'avion (côté pilote D) = chiffres PAIRS (2, 4)
+[FIN SCHÉMA]
+
+
+================================================================================
+FIN DU MODULE
+================================================================================
+
+Validation du support :
+  Rédacteur  : BOGOSAV Véronique
+  Vérificateur : Florian CHOISY
+  Approbateur  : Olivier CAMBERLEIN
+
+Tableau de révision :
+  Indice A — 06/10/2023 — Création — Tout le document
+
+================================================================================

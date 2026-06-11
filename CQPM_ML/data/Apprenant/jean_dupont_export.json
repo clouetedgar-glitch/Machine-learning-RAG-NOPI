@@ -1,0 +1,662 @@
+{
+    "type_requete": {
+        "nom": "ML" 
+    },
+    "apprenant": {
+        "id": 8,
+        "nom": "Dupont",
+        "prenom": "Jean"
+    },
+    "formation": {
+        "id": 8,
+        "titre": "test - test"
+    },
+    "temps_standard": [
+        {
+            "module_numero": 0,
+            "module_nom": "Accueil des stagiaires",
+            "sequence_numero": "01",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 0,
+            "module_nom": "Accueil des stagiaires",
+            "sequence_numero": "02",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "03",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "03",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "04",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "05",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "05",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "06",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "07",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "08",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "09",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "09",
+            "temps_standard": 21
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "09",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "1",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "1",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "11",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "12",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 1,
+            "module_nom": "Fondamentaux et pr\u00e9paration",
+            "sequence_numero": "12",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "01",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "02",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "03",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "04",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "05",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "06",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "07",
+            "temps_standard": 42
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "08",
+            "temps_standard": 42
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "09",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "1",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "11",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "12",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "13",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 2,
+            "module_nom": "Ajustage/accostage/Usinage",
+            "sequence_numero": "14",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "01",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "02",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "03",
+            "temps_standard": 42
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "04",
+            "temps_standard": 42
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "05",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "05",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "06",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "07",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "07",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "08",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "08",
+            "temps_standard": 3
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "09",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "1",
+            "temps_standard": 35
+        },
+        {
+            "module_numero": 3,
+            "module_nom": "Assemblage",
+            "sequence_numero": "11",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "01",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "01",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "02",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "02",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "02",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "03",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "03",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "04",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "04",
+            "temps_standard": 4
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "04",
+            "temps_standard": 1
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "05",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "06",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 4,
+            "module_nom": "Les proc\u00e9d\u00e9s sp\u00e9ciaux",
+            "sequence_numero": "06",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "01",
+            "temps_standard": 0
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "01",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "01",
+            "temps_standard": 47
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "01",
+            "temps_standard": 21
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "01",
+            "temps_standard": 0
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "02",
+            "temps_standard": 24
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "02",
+            "temps_standard": 24
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "02",
+            "temps_standard": 73
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "02",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "02",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "03",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "03",
+            "temps_standard": 14
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "03",
+            "temps_standard": 2
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "03",
+            "temps_standard": 7
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "04",
+            "temps_standard": 17
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "04",
+            "temps_standard": 21
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "04",
+            "temps_standard": 49
+        },
+        {
+            "module_numero": 5,
+            "module_nom": "Specialite client",
+            "sequence_numero": "04",
+            "temps_standard": 49
+        },
+        {
+            "module_numero": 6,
+            "module_nom": "revision",
+            "sequence_numero": "01",
+            "temps_standard": 21
+        },
+        {
+            "module_numero": 6,
+            "module_nom": "revision",
+            "sequence_numero": "02",
+            "temps_standard": 14
+        }
+    ],
+    "resultats_psychotechnique": [
+        {
+            "critere": "Aptitude \u00e0 spatialiser mentalement des plans.",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 3
+        },
+        {
+            "critere": "Conditions mat\u00e9rielles et environnement d\u2019\u00e9tude (ordinateur, connexion internet, supports p\u00e9dagogiques, temps, soutien familial) autod\u00e9clar\u00e9es.",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 8
+        },
+        {
+            "critere": "Confiance en ses capacit\u00e9s \u00e0 r\u00e9ussir autod\u00e9clar\u00e9e.",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 1
+        },
+        {
+            "critere": "Connaissances pr\u00e9alables en math\u00e9matique et fran\u00e7ais.",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 5
+        },
+        {
+            "critere": "Difficult\u00e9s \u00e0 retenir les informations autod\u00e9clar\u00e9es",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 6
+        },
+        {
+            "critere": "Difficult\u00e9s d\u2019attention et de concentration autod\u00e9clar\u00e9es",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 5
+        },
+        {
+            "critere": "Inqui\u00e9tude et stress en d\u00e9but de formation autod\u00e9clar\u00e9s",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 2
+        },
+        {
+            "critere": "Motivation de l\u2019apprenant.",
+            "note_min": 0,
+            "note_max": 10,
+            "score_obtenu": 7
+        }
+    ],
+    "resultats_epf": [
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "1. Identifie les documents n\u00e9cessaires \u00e0 la pr\u00e9paration (plans, gammes, fiches techniques, etc.)",
+            "critere": "Documents techniques identifi\u00e9s et compris",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "2. Identifie les outils, outillages, composants et consommables n\u00e9cessaires",
+            "critere": "\u00c9quipements, composants, consommables identifi\u00e9s",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "3. Contr\u00f4le l\u2019\u00e9tat des outils, composants, \u00e9quipements",
+            "critere": "V\u00e9rification de l\u2019\u00e9tat des mat\u00e9riels et outillages",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "4. Organise le poste de travail",
+            "critere": "Poste de travail conforme aux exigences",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "5. Porte les EPI adapt\u00e9s",
+            "critere": "Port des EPI",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "6. Comprend et/ou transmet les consignes li\u00e9es \u00e0 l\u2019activit\u00e9",
+            "critere": "Consignes comprises et/ou transmises de mani\u00e8re claire",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "7. Signale les non-conformit\u00e9s, besoins de r\u00e9approvisionnement ou anomalies identifi\u00e9es",
+            "critere": "Signalement des anomalies",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "1. V\u00e9rifier l\u2019approvisionnement du mat\u00e9riel, outils, composants n\u00e9cessaires aux op\u00e9rations de montage d\u2019\u00e9l\u00e9ments m\u00e9caniques",
+            "indicateur": "8. Suit les consignes d\u2019hygi\u00e8ne, de s\u00e9curit\u00e9 et d\u2019environnement",
+            "critere": "Application des r\u00e8gles d\u2019hygi\u00e8ne, s\u00e9curit\u00e9, FOD",
+            "score": "A",
+            "valeur_numerique": 1,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "1. Identifie et utilise les documents techniques n\u00e9cessaires",
+            "critere": "Documents techniques identifi\u00e9s, compris, utilis\u00e9s",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "2. V\u00e9rifie la validit\u00e9 des r\u00e9glages et effectue les essais pr\u00e9alables (\u00e9prouvette, but\u00e9e\u2026)",
+            "critere": "R\u00e9glages des outils v\u00e9rifi\u00e9s, test\u00e9s si besoin",
+            "score": "NA",
+            "valeur_numerique": 0,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "3. R\u00e9alise les op\u00e9rations d\u2019usinage selon les proc\u00e9d\u00e9s d\u00e9finis (per\u00e7age, taraudage, al\u00e9sage, fraisurage, lamage,\u00e9bavurage, chanfreinage)",
+            "critere": "Proc\u00e9d\u00e9 d\u2019usinage respect\u00e9 (ordre de fabrication, outils adapt\u00e9s)",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "4. Contr\u00f4le la conformit\u00e9 des usinages r\u00e9alis\u00e9s",
+            "critere": "Contr\u00f4le de conformit\u00e9 des usinages (dimensions, formes, \u00e9tats de surface, NDT si besoin)",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "5. Renseigne les documents de suivi",
+            "critere": "Renseignement des documents de suivi",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "6. S\u00e9lectionne et utilise les outils et moyens de contr\u00f4le adapt\u00e9s",
+            "critere": "S\u00e9lection et usage des moyens d\u2019usinage et de contr\u00f4le adapt\u00e9s",
+            "score": "NA",
+            "valeur_numerique": 0,
+            "ponderation": 1
+        },
+        {
+            "competence_pro": "4. R\u00e9aliser un usinage par enl\u00e8vement de mati\u00e8re sur un ensemble m\u00e9tallique et / ou composite et/ou hybride",
+            "indicateur": "8. Porte les EPI adapt\u00e9s et respecte les r\u00e8gles d\u2019hygi\u00e8ne, s\u00e9curit\u00e9, environnement (tri, rangement, FOD\u2026)",
+            "critere": "Port des EPI et respect des r\u00e8gles d\u2019hygi\u00e8ne, s\u00e9curit\u00e9, environnement",
+            "score": "ECA",
+            "valeur_numerique": 0.5,
+            "ponderation": 1
+        }
+    ]
+}

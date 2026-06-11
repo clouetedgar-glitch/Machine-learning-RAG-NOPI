@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package cqpm;
+
+// Un seul service — le routage ML vs RAG se fait via type_requete dans le JSON.
+service CQPMService {
+  rpc Process (RequestData) returns (ResponseData);
+}
+
+// ── Requête ──────────────────────────────────────────────────────────────
+// Contenu du fichier JSON apprenant.
+// Si type_requete.nom == "ML"  → prédiction temps + explication RAG
+// Si type_requete.nom == "RAG" → chatbot pur, champ "question" obligatoire
+message RequestData {
+  string json_content = 1;
+}
+
+// ── Réponse ──────────────────────────────────────────────────────────────
+message ModulePrediction {
+  int32  module_numero  = 1;
+  string module_nom     = 2;
+  double temps_predit   = 3;
+  double temps_standard = 4;
+  string ecart          = 5;
+}
+
+message ResponseData {
+  string type_requete = 1;   // "ML" ou "RAG"
+
+  // Champs remplis pour type_requete == "ML"
+  string apprenant_nom              = 2;
+  repeated ModulePrediction modules = 3;
+  double total_predit               = 4;
+  double total_standard             = 5;
+  repeated string difficultes       = 6;
+  string explication                = 7;
+  string aides_pedagogiques         = 8;
+
+  // Champs remplis pour type_requete == "RAG"
+  string reponse_chatbot  = 9;
+  repeated string sources = 10;
+
+  string error = 11;  // vide si succès
+}

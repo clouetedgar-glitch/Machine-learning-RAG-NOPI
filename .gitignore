@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Fichiers générés par gRPC (se régénèrent avec generate_proto.bat)
+grpc/service_pb2.py
+grpc/service_pb2_grpc.py
+grpc/service_pb2.pyi
+
+# Prédictions générées (sorties, pas sources)
+CQPM_ML/data/Predictions_Apprenant/
+
+# Fichiers temporaires Excel
+~$*.xlsx
+
+# VS Code
+.vscode/
+
+# Environnements virtuels
+venv/
+.venv/

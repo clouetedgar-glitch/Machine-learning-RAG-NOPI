@@ -1,0 +1,8 @@
+{
+    "type_requete": {
+        "nom": "RAG" 
+    },
+    "prompt": {
+        "question": "quels sont les differents risque de chute?"
+    }
+}

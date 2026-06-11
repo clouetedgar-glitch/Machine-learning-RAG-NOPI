@@ -1,0 +1,1463 @@
+SOURCE_PDF: C:\Users\2026.CLOUET.Edgar\Downloads\rag-local\rag-local\data\44-FORM-CT-042_A5 - Sécurité (1).pdf
+
+TOTAL_PAGES: 72
+
+================================================================================
+
+
+[PAGE 1]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+www.maser-engineering.com
+Sécurité
+FORM-CT-042_A6
+Durée du module : 4h
+1
+
+
+[PAGE 2]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+SOMMAIRE
+1.
+Introduction
+2.
+Signalisation
+3.
+Les risques de chutes
+4.
+La conduite d’engins et les règles de circulation
+5.
+Les produits chimiques
+6.
+Risques liés aux essais
+7.
+Les protections
+8.
+L’environnement
+2
+9.
+La sécurité des passagers et de l’avion
+10. Le SQCDP / SQDPH
+11. L’hygiène
+12. Le bruit
+
+
+[PAGE 3]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Introduction
+1
+3
+
+
+[PAGE 4]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.1 Cadre Juridique
+Obligation générale d’information et de formation :
+« Tout travailleur doit avoir reçu une formation pratique et appropriée en matière de sécurité. »
+Code du travail – Article L 4141-2
+Obligation des travailleurs :
+« Il incombe à chaque travailleur de prendre soin, en fonction de sa formation et selon ses 
+possibilités, de sa santé et de sa sécurité ainsi que de celles des autres personnes concernées 
+par ses actes ou ses omissions au travail. » 
+Code du travail – Article L 4122-1
+4
+
+
+[PAGE 5]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.2 Enjeux santé et sécurité
+❑ Aspects humains :
+•
+Physique
+•
+Moral
+5
+❑ Aspects réglementaires :
+•
+Code du travail
+•
+Règlement intérieur
+•
+Contrôle et pouvoir de l’administration
+❑ Aspects socio-économiques :
+•
+Image de marque
+•
+Climat social
+•
+Impact économique
+
+
+[PAGE 6]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.3 Approche de la prévention
+❑ ÉLIMINER les risques
+6
+
+
+[PAGE 7]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.3 Approche de la prévention
+❑ PROTÉGER, quand on ne peut éliminer
+7
+
+
+[PAGE 8]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.3 Approche de la prévention
+❑ SIGNALER, quand on ne peut ni éliminer ni protéger
+8
+
+
+[PAGE 9]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+1. Introduction
+1.4 En cas de blessure
+Toute blessure, même légère, doit être soignée et 
+enregistrée à l’infirmerie.
+9
+Informer IMPÉRATIVEMENT votre hiérarchie.
+
+
+[PAGE 10]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Signalisation
+2
+10
+
+
+[PAGE 11]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+2. Signalisation
+Panneaux d’interdiction : ronds, cerclés et barrés de rouge.
+11
+Panneaux d’avertissement et signalisation de risque ou de danger : 
+triangulaires à fond jaune.
+Panneaux d’obligation : ronds à fond bleu avec pictogramme blanc.
+Panneaux de sauvetage et de secours : panneaux à fond vert.
+Panneaux concernant le matériel ou l’équipement de lutte contre l’incendie : 
+panneaux à fond rouge.
+
+
+[PAGE 12]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+2. Signalisation
+Panneaux de sauvetage et de secours :
+12
+Point de rassemblement après évacuation :
+Lorsque le signal sonore retentit : 
+•
+Évacuer le bâtiment et se diriger vers les points de rassemblement 
+situés à l’extérieur.
+Rinçage des yeux :
+Lors d’une projection dans les yeux :
+•
+Rincer abondamment sans se frotter, 
+•
+Consulter l’infirmerie la plus proche.
+
+
+[PAGE 13]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+▪En cas d’incendie : 
+•
+Déclencher l’alarme incendie et appeler le 18 (ou 112).
+•
+Évacuer le bâtiment et rejoindre le point de rassemblement.
+▪Types d’extincteurs :
+•
+Classe AB (eau + additif) : feux de bois, papier, plastique, textile, liquides 
+inflammables.
+•
+Classe B (CO₂) : feux de liquides inflammables et feux électriques.
+•
+Classe ABC (poudre) : feux de solides, liquides inflammables et gaz.
+13
+Consignes générales 
+▪Ne pas utiliser les extincteurs sans avoir reçu une formation.
+▪Ne pas bloquer l’accès aux extincteurs.
+▪Les extincteurs sont localisés dans les bâtiments et à proximité des postes de travail.
+2. Signalisation
+
+
+[PAGE 14]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Les risques de chutes
+3
+14
+
+
+[PAGE 15]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+3. Les risques de chutes
+3.1 Chutes de hauteur
+Causes : 
+•
+Travail en hauteur
+•
+Utilisation d’échafaudage, passerelle, escabeau
+•
+Utilisation de plate-forme élévatrice 
+•
+Dispositif de plats-bords (réduit l’espace de mise au 
+vide entre l’avion et le dock)
+15
+Moyens de prévention : 
+•
+Toujours bien mettre les garde-corps et s’assurer du verrouillage
+•
+S’assurer d’avoir bien refermé le portillon de sécurité
+•
+Ne pas monter sur les garde-corps
+•
+Ne pas utiliser d’escabeaux près des garde-corps et des escaliers
+•
+Goupille de sécurité des plats-bords (verrouillage) et système de blocage (anti-recul, frein)
+
+
+[PAGE 16]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+3. Les risques de chutes
+3.1 Chutes de hauteur
+16
+Équipements hors des zones protégées :
+Pour les travaux hors zone protégée par les garde-corps ou sur la voilure :
+•
+Utiliser un harnais et une longe de sécurité
+•
+Utiliser les points d’ancrage
+•
+Interdiction de s’arrimer aux garde-corps
+Pour une porte avion ouverte sur l’extérieur :
+•
+Toujours mettre les filets de protection.
+
+
+[PAGE 17]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+3. Les risques de chutes
+3.2 Chutes d’objets
+Causes : 
+•
+Travail en hauteur
+•
+Utilisation d’échafaudage, passerelle, escabeau
+•
+Utilisation de plate-forme élévatrice
+•
+Utilisation d’un pont roulant 
+17
+Moyens de prévention : 
+•
+Ne pas passer sous des charges suspendues ou sous des engins de levage
+•
+Ne pas entreposer du matériel non nécessaire à la tâche
+•
+Ranger son poste de travail
+•
+Toujours penser aux personnes qui travaillent en dessous
+•
+En cas de travail dangereux en hauteur : baliser la zone de travail
+•
+S’assurer que les trappes sont bien refermées
+•
+S’assurer que la vérification journalière de l’échafaudage est bien réalisée
+
+
+[PAGE 18]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+3. Les risques de chutes
+3.3 Chutes de plain-pied
+Causes : 
+•
+État des sols : glissant (produits, eau, etc.) ou encombré 
+(tuyaux, outils, etc.)
+•
+État des planchers : stabilité des planchers dans les avions
+18
+Moyens de prévention : 
+•
+Ranger son poste de travail
+•
+Nettoyer le sol en cas d’épandage ou de fuite de produits
+•
+Toujours s’assurer de la stabilité des planchers
+
+
+[PAGE 19]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+La conduite d’engins et les règles de circulation
+4
+19
+
+
+[PAGE 20]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+Seules les personnes formées peuvent conduire ces engins
+20
+Chariot et plate-forme : 
+•
+Priorité aux engins
+•
+Respecter les règles de circulation
+•
+Ne pas utiliser ces engins pour transporter des personnes
+Pont roulant : 
+•
+Ne pas passer sous les charges suspendues
+4. La conduite d’engins et les règles de circulation
+Règles générales :
+•
+Être formé, autorisé, habilité et apte médicalement
+•
+Respecter les caractéristiques des engins
+•
+Toujours vérifier l’état des véhicules
+•
+Avant toute utilisation, s’assurer de posséder le CACES adapté à la conduite de 
+l’engin
+
+
+[PAGE 21]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+21
+4. La conduite d’engins et les règles de circulation
+5
+4
+3
+2
+1
+Ordre de priorité des usagers des voiries internes
+Stationnement réservé aux personnes 
+en situation de handicap (PMR)
+Emplacement de stationnement pour 
+livraison 
+(limitée 
+à 
+15 
+minutes, 
+chargement/déchargement uniquement)
+Passage obligatoire pour piétons :
+•
+Respectez les allées piétonnes !
+•
+Ne vous approchez pas d’un chariot 
+ou d’un camion en mouvement ou en 
+cours de manœuvre. Leur visibilité 
+peut être réduite, soyez vigilants !
+
+
+[PAGE 22]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Les produits chimiques
+5
+22
+
+
+[PAGE 23]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.1 L’étiquetage
+Toujours lire l’étiquetage des produits chimiques
+23
+Les dangers les plus importants sont signalés par ces symboles.
+
+
+[PAGE 24]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.2 Les pictogrammes
+24
+Produits chimiques : les 9 pictogrammes de danger* 
+*www.inrs.fr
+
+
+[PAGE 25]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.2 Les pictogrammes
+Agents chimiques Cancérogènes, Mutagènes et toxiques pour la Reproduction (CMR)
+Ces agents chimiques sont susceptibles de : 
+•
+Provoquer un cancer (C)
+•
+Provoquer des défauts génétiques héréditaires (M)
+•
+Avoir des effets néfastes chez la femme enceinte (R)
+•
+Avoir des effets néfastes sur le système reproducteur de l’homme ou de la 
+femme (R) 
+Ils sont classés en trois catégories :
+•
+Cat. 1A : Avéré
+•
+Cat. 1B : Supposé
+•
+Cat. 2 : Suspecté
+25
+
+
+[PAGE 26]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.3 Prévention
+Avant toute utilisation de produit chimique
+26
+Lire impérativement :
+•
+L’étiquetage du produit
+•
+La fiche de données de sécurité (FDS) du fournisseur
+•
+La mise en œuvre décrite dans les gammes et documents d’application 
+des procédés
+Après utilisation :
+•
+Refermer le produit
+•
+Ranger dans une armoire à produits chimiques en respectant le tableau de compatibilité
+•
+Jeter le produit souillé et de rinçage dans un bac de récupération des produits chimiques
+•
+Jeter les contenants dans les poubelles pour déchets industriels 
+Armoire sécurité
+
+
+[PAGE 27]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.4 Atmosphères explosives (ATEX)
+27
+Confinement
+Produits en 
+suspension
+Domaine 
+d’explosivité
+Source d’énergie
+Comburant
+Produits 
+combustibles
+Consignes à respecter:
+•
+Respecter les règles techniques définies
+•
+Respecter les règles d’utilisation des produits inflammables
+•
+Respecter l’interdiction de présence de toute source d’ignition (étincelles, points chauds, 
+matériel électrique sans logo , téléphones portables)
+Si présence de : 
+•
+Gaz, vapeurs, brouillards, poussières
+•
+Pictogramme
+Ex
+
+
+[PAGE 28]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+5. Les produits chimiques
+5.4 Atmosphères explosives (ATEX)
+28
+Travail en caisson
+•
+Il est interdit d’intervenir dans les caissons sans que le système d’aspiration/soufflage soit 
+installé et en marche.
+Utilisation de systèmes d’éclairage « ATEX »
+•
+Seuls les systèmes d’éclairage certifiés ATEX peuvent être utilisés dans ces zones
+•
+Vérifier que l’éclairage est en bon état et adapté à l’atmosphère explosive
+IMPORTANT
+Ne pas entreprendre de travail en atmosphère confinée sans :
+•
+Vous assurer d’avoir en votre possession un oxymètre
+•
+Qu’une deuxième personne puisse vous surveiller régulièrement et prévenir les secours 
+en cas d’incident 
+RISQUE D’ASPHYXIE
+Consignes de sécurité ATEX
+•
+Ne jamais travailler seul
+•
+Utiliser des EPI et outillage adaptés aux ATEX
+
+
+[PAGE 29]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Risques liés aux essais
+6
+29
+
+
+[PAGE 30]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+6. Risques liés aux essais
+6.1 Les types d’essais
+Types d’essais :
+•
+Trains d’atterrissage
+•
+Becs, voilures
+•
+Essais de pressurisation
+•
+Essais hydrauliques
+•
+Essais radar
+•
+Points fixes
+•
+Etc.
+30
+Dangers :
+•
+Heurt
+•
+Choc
+•
+Aspiration
+•
+Projection
+•
+Brûlures
+•
+Etc.
+
+
+[PAGE 31]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+6. Risques liés aux essais
+6.2 Sécurisation des essais
+Mesures de sécurité lors des essais :
+•
+Écran de visualisation
+•
+Périmètre de sécurité, balisage
+•
+Opérateurs au sol
+•
+Détecteur de présence 
+31
+Étiquette de danger d’incident :
+À positionner au poste de pilotage, sur la commande du système concerné 
+par l’intervention, ainsi qu’au niveau de l’intervention
+
+
+[PAGE 32]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+Que dois-je faire lorsque j'entends le message 
+sonore d'annonce d'un essai ?
+•
+Je termine ma tâche, si elle est courte
+•
+Je ne commence pas d’autres tâches
+•
+Je range mon matériel
+•
+Je quitte la zone
+•
+J’attends qu’on vienne me sortir de la zone
+32
+Exercice pédagogique
+
+
+[PAGE 33]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+6. Risques liés aux essais
+6.3 Risques électriques
+Il est interdit d’intervenir sur le circuit électrique sous tension sans protections ni formations et 
+autorisations associées (habilitation, qualification électrique, etc.).
+33
+Programme
+Génération
+A380
+115V - 400Hz 
+A320
+115V - 400Hz 
+A330
+115V - 400Hz 
+A350
+250V - 400Hz
+A400M
+115V - 400Hz 
+RISQUE D’ÉLECTRISATION
+RESPECTER LA CONSIGNATION
+Ne jamais intervenir sans l’avoir consigné au niveau 
+du cockpit et des prises de parcs (étiquette de danger).
+
+
+[PAGE 34]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+6. Risques liés aux essais
+6.4 Risques hydrauliques
+Il est interdit d’intervenir sur un circuit hydraulique sous pression sans protections ni 
+compétences associées, compte tenu des risques liés à la pression.
+34
+RISQUE D’ÉCRASEMENT
+RESPECTER LA CONSIGNATION
+Se renseigner sur l’état de l’avion avant toute intervention 
+sur les circuits hydrauliques ou sur les organes potentiellement en mouvement.
+Programme
+Bars
+PSI
+A380
+350
+5 000
+A320
+200
+3 000
+A330
+200
+3 000
+A400M
+200
+3 000
+
+
+[PAGE 35]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Les protections
+7
+35
+
+
+[PAGE 36]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+7. Les protections
+7.1 Rappel
+Les EPI (Équipement de Protection Individuelle) protègent contre les risques résiduels qui subsistent 
+après la mise en place des mesures de suppression et de protection collective des postes de travail.
+36
+Face à un risque, si la seule mesure préventive définie est le port de protections 
+individuelles, alors c’est une règle 
+À RESPECTER ET À FAIRE APPLIQUER
+Toute personne présente dans un 
+environnement de travail est 
+potentiellement exposée aux risques.
+
+
+[PAGE 37]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+7. Les protections
+7.2 Les protections collectives
+Protections collectives : mesures qui protègent tous les opérateurs dans la zone de travail.
+•
+Systèmes de ventilation
+•
+Balisage des zones
+•
+Protections générales (garde-corps, écrans, barrières…)
+37
+Balisage
+Aspiration
+
+
+[PAGE 38]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+7. Les protections
+7.3 Les protections individuelles
+38
+Les équipements de protection individuelle obligatoires
+Et selon l’activité…
+MANIPULER – NETTOYER avec lingettes
+NETTOYER au DIESTON (Grande Qté – Espace confiné)
+PERCER – ALÉSER
+APPLIQUER / ÉBAVURER LES RESINES – AJUSTER
+SOUFFLER – PERCER MANUELLEMENT
+POSER DES FIXATIONS SERTIES
+TRAVAILLER : Poste Caisson, 
+Poste Bati (Cathédrale panneaux), Dans zone kitting
+MANUTENTIONNER AU PONT
+Partout dans l’atelier et pour 
+tous…
+Depuis un téléphone interne
+15
+18
+Liaison directe avec 
+le poste de secours
+*Sur site client
+
+
+[PAGE 39]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+7. Les protections
+7.3 Les protections individuelles
+39
+Les équipements de protection individuelle obligatoires
+Vigilance accrue lors des phases de perçage
+▪Toujours suivre les consignes de sécurité, les modes opératoires et les fiches 
+d’instructions.
+▪Utiliser les outillages adéquats pour vos opérations (carré de perçage, fourchette…).
+▪Ne jamais positionner sa main derrière la matière à usiner (risque de perforation de la 
+main/doigt).
+▪Veiller à ce que l’assemblage soit bien maintenu par l’outillage adéquat lors de la 
+réalisation des perçages (utilisation de presses, pinces, agrafes…).
+▪Porter les EPI adaptés aux risques (lunettes de protection, bouchons d’oreilles, etc.).
+▪Interdiction de porter des gants lors de l’utilisation de toute machine tournante en 
+fonctionnement (perceuse manuelle et à colonne, aléseuse…). Risque de blessure grave 
+(entrainement de la main)
+▪En cas de doute, ne pas hésiter à demander de l'aide à un collègue ou à un superviseur.
+
+
+[PAGE 40]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+L’environnement
+8
+40
+
+
+[PAGE 41]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+8. L’environnement
+8.1 La norme ISO 14001
+41
+Quels sont les engagements et objectifs environnementaux ?
+Ils sont définis par le client et affichés au poste, et peuvent concerner :
+•
+Les déchets
+•
+L’eau
+•
+Les produits chimiques
+•
+La gestion des énergies
+Il s’agit d’un engagement de la direction
+La norme ISO 14001 est un standard international créé par l'Organisation Internationale de 
+Normalisation (ISO) pour aider les entreprises à structurer leur démarche environnementale.
+Elle ne se contente pas d'imposer des exigences rigides, mais propose un cadre flexible permettant 
+à chaque organisation de développer une approche sur mesure.
+Dans ce cadre, chaque entreprise définit des engagements et objectifs 
+environnementaux afin de piloter concrètement ses actions.
+
+
+[PAGE 42]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+8. L’environnement
+8.2 Au quotidien
+42
+À quoi devez-vous particulièrement veiller ?
+▪Propreté et organisation du poste
+•
+Maintenir le poste de travail propre et rangé,
+•
+Ranger correctement les produits en cours d’utilisation.
+▪Tri sélectif des déchets 
+•
+BLEU = Déchets propres valorisables (plastiques, papiers, bois, cartons, etc.)
+•
+JAUNE = Déchets non valorisables et ordures ménagères (déchets alimentaires, etc.)
+•
+ROUGE = Déchets souillés solides (chiffons, contenants vides, cartouches de mastic, etc.)
+Note : Les couleurs sont 
+données à titre indicatif
+
+
+[PAGE 43]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+8. L’environnement
+8.2 Au quotidien
+43
+▪Stockage et conservation des produits chimiques
+•
+Stocker les fûts et bidons sur bac de rétention,
+•
+Stocker les petits flacons ou bidons étiquetés, en armoire ou sur gondoles 
+pour consommation courante,
+•
+Toujours refermer les contenants après utilisation,
+•
+Ne jamais rejeter les produits dans le pluvial ou les eaux de vannes 
+(sanitaires, éviers…).
+▪Bonnes pratiques environnementales
+•
+Économiser l’énergie (éclairage, équipements…),
+•
+Respecter le voisinage : limiter le bruit et les émissions polluantes,
+•
+Limiter les quantités sorties du stock pour réduire les déchets.
+
+
+[PAGE 44]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+8. L’environnement
+8.3 En cas d’incident
+44
+Que faire en cas d’incident (déversement, incendie,…) ?
+▪Déversement : stopper la cause si possible et entourer le produit d’absorbant,
+▪Informer immédiatement sa hiérarchie et le relais environnement,
+▪Si nécessaire : appeler les pompiers.
+
+
+[PAGE 45]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+La sécurité des passagers et de l’avion
+9
+45
+
+
+[PAGE 46]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.1 Les FOD
+Dans le cadre de la sécurité aéronautique, il est essentiel de surveiller et de prévenir la présence 
+de corps étrangers à l’intérieur de l’avion.
+Qu’est-ce qu’un FOD ?
+FOD : Foreign Object Damage / Foreign Object Debris
+Signification :
+•
+Foreign Object Damage = Dommage causé par un corps étranger
+•
+Foreign Object Debris = Débris ou objet étranger
+Définition : 
+Tout objet, substance ou débris qui ne fait pas partie de l’avion et qui peut causer un dommage 
+ou compromettre la sécurité (ex. : outil oublié, pièce détachée, saleté, etc.).
+46
+
+
+[PAGE 47]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.2 Exemple de FOD
+Exemples
+▪Quelques débris trouvés dans la soute en vrac.
+Tout corps étranger, même de petite taille, ne doit jamais être laissé dans l’avion.
+47
+
+
+[PAGE 48]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.2 Exemple de FOD
+▪Une lampe baladeuse découverte dans le réservoir central d’un A320.
+Les FOD peuvent être de toutes tailles et de toutes formes.
+48
+
+
+[PAGE 49]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.2 Exemple de FOD
+▪Objet trouvé sur un rail de volet suite à une recherche de dommages.
+Les objets FOD oubliés peuvent endommager l’avion.
+49
+
+
+[PAGE 50]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+TOLÉRANCE ZÉRO pour les fautes
+« Ensemble, nous devons changer nos habitudes »
+9. La sécurité des passagers et de l’avion
+9.3 Politique du groupe
+Différence entre une erreur et une faute :
+▪Perdre ou oublier un objet est une erreur.
+▪Ne pas signaler une erreur est une faute.
+▪Une faute entraîne une sanction.
+50
+
+
+[PAGE 51]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.4 Prévention et contrôle
+Trois exigences garantissant la maîtrise de la gestion du matériel
+▪Marquage et responsabilisation
+•
+Utiliser le matériel défini et approprié.
+•
+Tout matériel doit être marqué.
+•
+L’ensemble des outils est sous la responsabilité de son utilisateur.
+▪Inventaires après chaque intervention
+•
+Vérifier et contrôler le matériel utilisé pour garantir qu’aucun objet ne 
+manque.
+▪Déclaration de perte ou de vol
+•
+Signaler immédiatement toute perte ou vol de matériel selon la 
+procédure en vigueur.
+51
+Exemple de coffre 
+opérationnel
+Clé de 2 pouces retrouvée 
+dans une voilure
+
+
+[PAGE 52]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.5 Méthode 5S
+La première condition pour réaliser un travail de qualité sur un poste est d’avoir un 
+environnement propre, rangé et ergonomique.
+La méthode 5S consiste à optimiser le rangement, la propreté et l’organisation du poste de 
+travail afin d’améliorer l’efficacité et la sécurité.
+52
+5S : O.R.D.R.E
+Rendre l’espace de travail évident et 
+fonctionnel.
+Chaque outil ou matériel doit avoir sa place 
+clairement identifiée
+Garder l’espace de travail propre et ordonné afin 
+de repérer immédiatement les problèmes.
+Ce nettoyage et rangement s’inscrit dans un 
+processus d’amélioration continue.
+DÉPOUSSIÉRER
+RENDRE 
+STANDARD
+ÊTRE 
+RIGOUREUX
+RANGER
+ORDONNER
+Trier et éliminer
+Est-ce utile ?
+Seiri
+Trouver ce qu’il 
+faut quand il faut !
+Seiton
+Le standard est-il 
+respecté ?
+Sinon pourquoi ?
+Shitsuke
+Quelles règles 
+pour tous ?
+Seiketsu
+Traiter les sources 
+de salissures.
+Y a-t-il des traces ?
+Seiso
+5S
+
+
+[PAGE 53]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+9. La sécurité des passagers et de l’avion
+9.5 Méthode 5S
+Il y a cinq mots commençant par la lettre « S » (en japonais) qui décrivent les étapes vers 
+l’amélioration continue :
+53
+1. Supprimer : Éliminer le superflu et ce qui n’est pas nécessaire sur le poste de travail.
+2. S’organiser : Ranger le matériel pour que tout ait sa place clairement identifiée.
+3. Savoir tenir propre : Maintenir l’espace de travail propre et ordonné pour repérer rapidement 
+les problèmes.
+4. Standardiser : Mettre en place des règles et méthodes uniformes pour maintenir l’organisation 
+et la propreté.
+5. Suivre et améliorer : Contrôler régulièrement et améliorer continuellement les pratiques de 
+travail.
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+
+
+[PAGE 54]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Le SQCDP / SQDPH
+10
+54
+
+
+[PAGE 55]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.1 Définition
+55
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+SQCDP
+Sécurité
+Qualité
+Coûts
+Délais
+Personnel
+OU
+SQDPH
+Sécurité
+Qualité
+Délais
+Productivité
+Homme
+Le SQCDP (ou SQDPH) est un indicateur de performance qui permet de suivre et d’améliorer 
+simultanément la qualité, la sécurité, la productivité et l’hygiène dans un environnement de travail.
+
+
+[PAGE 56]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.1 Définition
+56
+SQCDP
+Abréviation de : Sécurité, Qualité, Coût, Délai, Personnes.
+Il s’agit d’un outil collaboratif très utile, souvent intégré dans un tableau de bord opérationnel, 
+permettant de suivre et d’atteindre les objectifs fixés.
+
+
+[PAGE 57]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.1 Définition
+57
+La méthode SQCDP, pourquoi faire ?
+La finalité de cette méthode est de parvenir à des processus de production et de fonctionnement 
+sans défauts.
+Concrètement, l’outil SQCDP se présente sous forme de tableaux, chaque tableau comprend une case 
+correspondant à chaque jour du mois (le SQCDP se déroule sur un mois). 
+À la fin de chaque journée, l’équipe se réunit pour colorer la case du jour correspondant :
+•
+Vert : tout s’est bien passé.
+•
+Rouge : un problème est survenu (défauts, pannes, accidents, etc.).
+Si un problème est apparu, alors l’entreprise doit prendre les mesures nécessaires.
+Ce processus est réitéré tous les jours et permet, à la fin du mois, d’obtenir un compte-rendu visuel 
+des performances et du bon fonctionnement de l’équipe sur cette période.
+
+
+[PAGE 58]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.1 Définition
+58
+Comment appliquer la méthode SQCDP ?
+Le fonctionnement de cette méthode est simple, mais contrairement aux idées reçues, les décisions 
+prises pour remplir les cases à la fin de chaque journée ne sont pas arbitraires.
+En réalité, chacune des 5 lettres du SQCDP correspond à un ensemble de critères à considérer. 
+Cependant, il n’existe pas de liste strictement définie pour chaque aspect : le choix des critères 
+dépend de la pertinence des indicateurs et des méthodes internes.
+La méthode SQCDP est très visuelle et synthétique : tous les indicateurs ne seront donc pas 
+représentés dans le tableau. 
+Ces KPI (Key Performance Indicators) doivent être soigneusement choisis, car ils fourniront un 
+signal clair et tranché à l’issue de la journée (vert ou rouge).
+
+
+[PAGE 59]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.1 Définition
+59
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+Quand ? 
+Par exemple : 8h30 tous les matins
+Durée : 10 minutes
+Qui ? 
+Animation : Chef de section
+Participants : Chefs d’équipe, compagnons, …
+Comment ? 
+Sécurité
+Est-ce qu’il y a eu des accidents la veille ? 
+→Si oui : colorier en rouge la case de la journée de la veille
+→Si non : est-ce qu’il y a eu des presqu’accidents ? 
+−Si oui : colorier en orange
+−Si non : colorier en vert
+Si rouge : HSE déjà informé
+Si orange : information donnée par le chef de section
+Comment ? 
+Qualité
+Est-ce qu’il y a eu des retours internes la veille ? 
+→Si non : vert.
+→Si oui : rouge, avec explication par le chef de section ou le chef d’équipe, et rédaction éventuelle d’une action corrective.
+→Si nouvelle alerte qualité : présentation et discussion
+Comment ? 
+Délai
+Renseigné par le chef de section, à partir de l’analyse, avec commentaires pour les chefs d’équipe
+Comment ?
+Productivité
+Revue de la performance de la veille :
+→Objectif atteint : vert
+→Objectif presque atteint : orange
+→Bien en dessous de l’objectif : rouge (limites à définir)
+Si Délai et Productivité sont plutôt rouges : discussion et rédaction d’actions (ou revue des actions en cours).
+Comment ? 
+Hommes
+Est-ce qu’il y a des absences imprévues aujourd’hui ?
+→Si oui : rouge et ajout des noms.
+→Si non : vert.
+Est-ce qu’il y a eu des retards ?
+→Si oui : rouge.
+→Si non : vert, avec retour à faire vers les responsables.
+
+
+[PAGE 60]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+10.2 Application
+60
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+SÉCURITÉ
+= 0 accident de travail
+= Accident de travail
+= Presque accident 
+TP
+TP
+TP
+TP
+TP
+
+
+[PAGE 61]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+61
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+QUALITÉ
+Objectif non atteint
+Objectif atteint
+10.2 Application
+
+
+[PAGE 62]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+62
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+DÉLAI
+ 
+Aucun encours dans le rouge
+Au moins 2 encours dans le rouge 
+1 encours dans le rouge
+10.2 Application
+
+
+[PAGE 63]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+63
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+PRODUCTION
+Objectif atteint ( > 4 pièces)
+Objectif presque atteint (de 2 à 4 pièces)
+Objectif non atteint ( < 2 pièces)
+TP
+TP
+TP
+TP
+TP
+TP
+10.2 Application
+
+
+[PAGE 64]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+64
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+HOMMES
+11
+22
+10
+23
+9
+24
+8
+16
+21
+25
+7
+15
+20
+26
+6
+14
+19
+27
+5
+13
+18
+28
+4
+12
+17
+29
+3
+30
+2
+31
+1
+ 
+(+ de 4 op)
+ 
+(de 3 à 4 op)
+ 
+(de 0 à 2 op)
+10.2 Application
+
+
+[PAGE 65]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+10. Le SQCDP / SQDPH
+65
+SEIRI ; SEITON ; SEISO ; SEIKETSU ; SHITSUKE
+10.2 Application
+Indicateurs et objectifs par section TS
+SQDPH
+Indicateurs
+Objectifs
+Sécurité
+Nombre d’accidents de travail et de presque 
+accidents
+Zéro accident / TP
+Qualité
+Nombre de rebuts
+< 1 / TP
+Délai
+Indicateur : poste de charge-capacité / section
+Si une section est dans le rouge, alors l’indicateur 
+est rouge
+Production
+Nombre de postes ou de dossiers / section ou poste 
+/ opérateur
+Si l’objectif n’est pas atteint dans au moins une des 
+trois sections, alors c’est en rouge
+Hommes 
+Personnel absent ou en retard
+Mesure de l’absentéisme :
+→> 10 %
+→5 à 10 %
+→< 5 %
+À définir en nombre d’opérateurs dans la section
+
+
+[PAGE 66]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+L’hygiène
+11
+66
+
+
+[PAGE 67]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+11. L’hygiène
+67
+Interdiction de fumer et de vapoter
+Alcool & Stupéfiants
+Interdiction d’introduire dans l’établissement des boissons alcoolisées, des produits dangereux, toxiques ou stupéfiants.
+Interdiction de pénétrer ou de séjourner en état d’ivresse dans l’établissement.
+Hygiène individuelle et collective
+Se laver les mains avant de manger (savons disponibles dans les sanitaires)
+Interdiction de fumer ou de vapoter en dehors des zones prévues à cet effet (zones interdites aux mineurs)
+Des cendriers et des abris sont mis à votre disposition sur le site client.
+Éteindre et jeter les mégots dans les cendriers
+
+
+[PAGE 68]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+11. L’hygiène
+68
+Maladies, épidémies et pandémies
+ex : COVID-19, H1N1, grippe saisonnière, gastro-entérite, etc.
+En période de circulation des bactéries et des virus :
+Respectez les consignes établies par les pouvoirs publics nationaux et locaux.
+Respectez les gestes barrières !
+Port du masque obligatoire 
+(chirurgical ou FFP2/FFP3) si positif 
+au Covid-19.
+7
+Respecter une distanciation avec les 
+autres d’au moins 1 mètre
+Ne pas se serrer la main / Ne pas se faire la 
+bise.
+Se laver les mains consciencieusement et se 
+désinfecter ensuite
+Tousser et/ou éternuer dans un 
+mouchoir jetable ou dans son coude.
+Éviter de se porter les mains au visage.
+
+
+[PAGE 69]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+Le bruit
+12
+69
+
+
+[PAGE 70]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+12. Le bruit
+70
+Une exposition quotidienne à un niveau de bruit supérieur 
+ou égal à 80 dB(A) peut avoir des effets néfastes :
+▪
+Fatigue auditive dans un premier temps, puis
+▪
+Perte auditive irréversible.
+Certaines opérations sont particulièrement 
+bruyantes.
+Mettez vos protections auditives AVANT d’entrer 
+dans les ateliers et ne les retirez QU’UNE FOIS 
+SORTI des ateliers !!
+Bruits au poste d’ajusteur
+Bruits du quotidien
+Exemples de niveaux de bruit selon l’activité
+
+
+[PAGE 71]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+www.maser-engineering.com
+FIN DU MODULE
+MERCI POUR VOTRE ATTENTION
+
+
+[PAGE 72]
+--------------------------------------------------------------------------------
+[NATIVE_TEXT]
+FORM-CT-042_A6
+Tableau de révision
+Nom(s) rédacteurs(s)
+Nom(s) vérificateur(s)
+Nom de l’approbateur
+Romain DELEPIERRE
+Florian CHOISY
+Edwige TIBERGHIEN
+Indice
+Date
+Résumé et raisons de la modification
+Diapositives concernées
+A1
+27/09/2023
+Création
+Tout le document
+A2
+11/03/2024
+Rajout chapitre 10 SQCDP
+Pages 56 à 66
+A3
+03/05/2024
+Rajout bruit, hygiène et protection perçage
+Pages 41 et 68 à 71
+A4
+16/10/2024
+Mise à jour suite à veille
+Pages 13, 15–17, 20, 23–28, 30, 
+35, 36, 40, 46, 68 et 71
+A5
+03/12/2025
+Mise à jour, corrections et rechartage
+Tout le document
+Tableau de révision
+Validation du support
+72

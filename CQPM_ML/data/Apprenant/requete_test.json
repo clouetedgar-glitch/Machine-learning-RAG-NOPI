@@ -1,0 +1,8 @@
+{
+    "type_requete": {
+        "nom": "RAG" 
+    },
+    "prompt": {
+        "question": "a quoi correspond Code du travail – Article L 4122-1 et 4141-2?"
+    }
+}
